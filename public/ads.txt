@@ -1,0 +1,11 @@
+# ============================================================================
+# Sheru Bhai: Indian Business Empire — ads.txt (IAB Authorized Digital Sellers)
+# ============================================================================
+# Place this file in the root of your GitHub Pages repository (next to index.html).
+# Uncomment and replace the publisher ID below with your real AdSense / Ad network entry.
+#
+# Example for Google AdSense:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+#
+# Example for Adsterra / Monetag / other sellers:
+# Paste the exact lines provided in your ad network dashboard below.

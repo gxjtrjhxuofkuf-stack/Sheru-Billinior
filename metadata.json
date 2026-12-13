@@ -1,0 +1,8 @@
+{
+  "name": "Sheru Bhai: Indian Business Empire",
+  "description": "Rise from a rainy Indian footpath to a galactic business empire as Sheru the White Lion across 61 businesses, 61 managers, 20 story chapters, rival auctions, and mini-games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
